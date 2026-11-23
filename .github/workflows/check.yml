@@ -1,0 +1,24 @@
+name: Check
+
+# Runs on branch pushes and pull requests. Tag pushes are skipped: the release workflow
+# runs this check itself before publishing.
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  lua:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install Lua
+        run: sudo apt-get update && sudo apt-get install -y lua5.4
+
+      - name: Check Lua syntax
+        run: luac5.4 -p ./*.lua

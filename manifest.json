@@ -1,0 +1,12 @@
+{
+	"id": "io.github.joachimklug.ps-keychain-generator",
+	"name": "Name Keychain Generator",
+	"version": "1.0.0",
+	"min_slicer_version": "3.0.0-alpha13",
+	"author": "85b16e87-ae7b-4347-9a45-46af0dee27fa",
+	"description": "Create 3D-printable name keychains directly in PrusaSlicer. Enter one name or a comma-separated list to get one keychain per name. Choose the font, a body that follows the letters or a rounded rectangle or pill, the ring position, and print the raised letters in a second color with a filament change or a second tool.",
+	"license": "BSD-3-Clause",
+	"required_apis": {
+		"project.plugin": "1.0.0"
+	}
+}
