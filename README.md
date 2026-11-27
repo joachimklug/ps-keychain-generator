@@ -2,6 +2,8 @@
 
 Create 3D-printable name keychains directly in PrusaSlicer. Enter one name, or a comma-separated list to get one keychain per name. Choose the font, the body shape, and where the ring goes, and print the raised letters in a second color.
 
+![Two-color name keychain with a pill-shaped body and a ring on the left, on the build plate in PrusaSlicer](assets/example.png)
+
 This plugin requires **PrusaSlicer 3.0.0-alpha13 or newer**, the first version with the in-app Plugin Marketplace. See the [PrusaSlicer release notes](https://github.com/prusa3d/PrusaSlicer/releases/tag/version_3.0.0-alpha13#plugin-marketplace).
 
 ## Quick start
